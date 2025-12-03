@@ -1,0 +1,6 @@
+@CoffeeDirectAPI_HostAddress = http://localhost:5168
+
+GET {{CoffeeDirectAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
